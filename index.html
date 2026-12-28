@@ -1,306 +1,1791 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Divyanshu Yadav — Trader, Investor and Content Creator.">
-  <meta property="og:title" content="Divyanshu Yadav">
-  <meta property="og:description" content="Trader • Investor • Content Creator">
-  <meta property="og:type" content="website">
-  <title>Divyanshu Yadav — Trader • Investor • Creator</title>
-  <link rel="icon" type="image/png" href="favicon.png?v=2">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Divyanshu Yadav — Trader, Investor &amp; Content Creator</title>
+  <meta name="description" content="Personal portfolio of Divyanshu Yadav — risk-first trading, long-term investing, and digital content across YouTube, Instagram, and X." />
+  <link rel="canonical" href="https://divyanshuyadav.com/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=3" />
+  <link rel="icon" type="image/png" href="favicon.png?v=3" />
+  <link rel="apple-touch-icon" href="favicon.png?v=3" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://divyanshuyadav.com/" />
+  <meta property="og:title" content="Divyanshu Yadav — Trader, Investor &amp; Content Creator" />
+  <meta property="og:description" content="Work, market perspectives, and digital content across trading, investing, and ideas." />
+  <meta property="og:image" content="https://divyanshuyadav.com/assets/og-image.jpg" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Divyanshu Yadav — Trader, Investor &amp; Content Creator" />
+  <meta name="twitter:description" content="Work, market perspectives, and digital content across trading, investing, and ideas." />
+  <meta name="twitter:image" content="https://divyanshuyadav.com/assets/og-image.jpg" />
+  <meta name="theme-color" content="#070708" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Divyanshu Yadav",
+    "url": "https://divyanshuyadav.com/",
+    "image": "https://divyanshuyadav.com/assets/hero-editorial.jpg",
+    "jobTitle": "Trader, Investor & Content Creator",
+    "sameAs": [
+      "https://youtube.com/@divyanshu_yadav",
+      "https://instagram.com/divyanshupov",
+      "https://x.com/divyanshupov"
+    ]
+  }
+  </script>
+
   <style>
-    :root{--bg:#0a0a0b;--surface:#111214;--line:#242529;--text:#f5f5f2;--muted:#a7a7a2;--accent:#d8ff55}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}
-    body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",system-ui,sans-serif;line-height:1.55}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
-    nav{position:fixed;top:0;left:0;right:0;z-index:10;background:rgba(10,10,11,.72);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.07)}
-    .navin{height:72px;display:flex;align-items:center;justify-content:space-between}.logo{font-weight:700;letter-spacing:.08em}
-    .navlinks{display:flex;gap:28px;color:#c9c9c4;font-size:14px}.navlinks a:hover{color:#fff}
-    .hero{min-height:100vh;display:grid;align-items:center;padding:120px 0 70px;position:relative;overflow:hidden}
-    .hero:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:rgba(216,255,85,.06);filter:blur(80px);right:-170px;top:90px}
-    .grid{display:grid;grid-template-columns:1.08fr .92fr;gap:70px;align-items:center}
-    .eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.22em;color:var(--accent);margin-bottom:22px}
-    h1{font-family:"Playfair Display",serif;font-size:clamp(58px,8vw,108px);line-height:.92;letter-spacing:-.055em;margin:0 0 26px}
-    .lead{font-size:clamp(20px,2.5vw,30px);max-width:650px;color:#ddd;line-height:1.25;margin:0 0 22px}
-    .sub{max-width:600px;color:var(--muted);font-size:16px}
-    .actions{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}
-    .btn{padding:13px 18px;border:1px solid var(--line);border-radius:999px;font-weight:600;font-size:14px;transition:.2s}
-    .btn.primary{background:var(--text);color:#111;border-color:var(--text)}
-    .connect-btn{background:var(--accent);color:#0a0a0b;border-color:var(--accent);display:inline-flex;position:relative;z-index:5;pointer-events:auto;align-items:center;justify-content:center;gap:10px;cursor:pointer;touch-action:manipulation}
-    .ig-icon{width:18px;height:18px;flex:0 0 18px}
-    .btn:hover{transform:translateY(-2px)}
-    @media(max-width:800px){.actions .btn{min-height:48px;padding:13px 20px}.connect-btn{background:var(--accent);color:#0a0a0b}}
-    .portrait{height:610px;border-radius:28px;overflow:hidden;background:#151618;border:1px solid var(--line);position:relative}
-    .portrait img{width:100%;height:100%;object-fit:cover;object-position:40% center;filter:saturate(.85) contrast(1.03)}
-    .portrait:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 65%,rgba(0,0,0,.48))
+    :root {
+      --bg: #070708;
+      --bg-elevated: #0d0e11;
+      --surface: #111216;
+      --surface-hover: #16181d;
+      --line: rgba(255, 255, 255, 0.085);
+      --line-strong: rgba(255, 255, 255, 0.18);
+      --text: #f4f4ef;
+      --muted: #b2b2ac;
+      --subtle: #8d8d87;
+      --accent: #d8ff55;
+      --accent-hover: #e5ff8a;
+      --accent-ink: #070708;
+      --radius-xl: 24px;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-pill: 999px;
+      --nav-h: 72px;
+      --max-w: 1160px;
+      --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+      --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
     }
-    section{padding:110px 0;border-top:1px solid var(--line)}.sectionhead{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:46px}
-    .kicker{color:var(--accent);font-size:12px;letter-spacing:.18em;text-transform:uppercase}.sectiontitle{font-family:"Playfair Display",serif;font-size:clamp(38px,5vw,64px);line-height:1;margin:8px 0 0}
-    .about{display:grid;grid-template-columns:1fr 1fr;gap:70px}.about p{font-size:20px;color:#d2d2ce;margin:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
-    .fact{background:var(--surface);padding:28px}.fact b{display:block;font-size:18px;margin-bottom:6px}.fact span{color:var(--muted);font-size:14px}
-    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:30px;min-height:220px;display:flex;flex-direction:column;justify-content:space-between;transition:.25s}
-    .card:hover{transform:translateY(-4px);border-color:#41434a}.cardnum{color:#777;font-size:13px}.card h3{font-size:25px;margin:18px 0 8px}.card p{color:var(--muted);margin:0}.arrow{font-size:24px;margin-top:25px}
-    .socials{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.social{padding:24px;border:1px solid var(--line);border-radius:18px;display:flex;justify-content:space-between;align-items:center;background:#0e0f10}.social:hover{background:#151619}
-    .social small{color:var(--muted);display:block;margin-top:4px}.footer{padding:35px 0;color:#777;font-size:13px;display:flex;justify-content:space-between}
-    @media(max-width:800px){.navlinks{display:flex;gap:12px;font-size:12px}.grid,.about{grid-template-columns:1fr}.portrait{height:470px}.hero{padding-top:100px}.cards,.socials{grid-template-columns:1fr}.sectionhead{display:block}.wrap{width:min(100% - 28px,1120px)}}
-  
-/* Connect: subtle lime atmosphere + scratch-style social logos */
-#connect{
-  position:relative;
-  overflow:hidden;
-  isolation:isolate;
-}
 
-#connect::before{
-  content:"";
-  position:absolute;
-  width:680px;
-  height:680px;
-  right:-250px;
-  top:40%;
-  border-radius:50%;
-  background:radial-gradient(
-    circle,
-    rgba(216,255,85,.10) 0%,
-    rgba(216,255,85,.045) 28%,
-    transparent 68%
-  );
-  filter:blur(25px);
-  z-index:-2;
-  pointer-events:none;
-}
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
 
-#connect::after{
-  content:"";
-  position:absolute;
-  width:900px;
-  height:500px;
-  right:-360px;
-  top:28%;
-  background:repeating-linear-gradient(
-    -28deg,
-    transparent 0 38px,
-    rgba(216,255,85,.035) 39px 41px,
-    transparent 42px 78px
-  );
-  opacity:.7;
-  filter:blur(1px);
-  z-index:-1;
-  pointer-events:none;
-}
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
 
-/* Keep the cards clean — no yellow border/glow */
-#connect .social{
-  position:relative;
-  overflow:hidden;
-  background:rgba(14,15,16,.82);
-  border:1px solid rgba(255,255,255,.15);
-  backdrop-filter:blur(12px);
-  transition:transform .25s ease,border-color .25s ease,background .25s ease;
-}
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
 
-/* Scratch marks across the social logo */
-#connect .social-logo{
-  position:relative;
-  width:64px;
-  height:64px;
-  flex:0 0 64px;
-  display:grid;
-  place-items:center;
-  border-radius:16px;
-  background:#111214;
-  border:1px solid rgba(255,255,255,.12);
-  overflow:hidden;
-}
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse 65% 42% at 82% 8%, rgba(216, 255, 85, 0.055), transparent 60%),
+        radial-gradient(ellipse 50% 35% at 12% 72%, rgba(255, 255, 255, 0.022), transparent 65%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
 
-#connect .social-logo::before,
-#connect .social-logo::after{
-  content:"";
-  position:absolute;
-  left:-12%;
-  width:124%;
-  height:7px;
-  background:rgba(255,255,255,.16);
-  border-radius:999px;
-  transform:rotate(-10deg);
-  pointer-events:none;
-}
+    /* Subtle tactile film grain */
+    .grain-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      pointer-events: none;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
 
-#connect .social-logo::before{top:29%}
-#connect .social-logo::after{
-  top:58%;
-  opacity:.72;
-  transform:rotate(7deg);
-}
+    /* Scroll progress hairline */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2px;
+      width: 0%;
+      background: var(--accent);
+      z-index: 100;
+      transition: width 0.08s linear;
+    }
 
-/* Extra thin scratch */
-#connect .social-logo .scratch{
-  position:absolute;
-  width:125%;
-  height:3px;
-  background:rgba(216,255,85,.38);
-  top:45%;
-  left:-12%;
-  transform:rotate(-5deg);
-  border-radius:999px;
-  z-index:3;
-}
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-/* Platform logos */
-#connect .social-logo svg{
-  width:34px;
-  height:34px;
-  position:relative;
-  z-index:2;
-}
+    button {
+      font: inherit;
+      color: inherit;
+      background: none;
+      border: 0;
+      cursor: pointer;
+    }
 
-#connect .social-content{
-  display:flex;
-  align-items:center;
-  gap:20px;
-}
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible,
+    select:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
 
-#connect .social-arrow{
-  font-size:25px;
-  opacity:.9;
-}
+    .skip-link {
+      position: fixed;
+      top: -100%;
+      left: 16px;
+      z-index: 120;
+      padding: 10px 16px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+      font-size: 13px;
+      border-radius: var(--radius-pill);
+    }
+    .skip-link:focus {
+      top: 14px;
+    }
 
-#connect .social:hover{
-  transform:translateY(-3px);
-  border-color:rgba(216,255,85,.28);
-  background:#121315;
-}
+    .container {
+      width: min(var(--max-w), calc(100% - 48px));
+      margin-inline: auto;
+    }
 
-@media(max-width:800px){
-  #connect::before{
-    width:520px;
-    height:520px;
-    right:-260px;
-    top:45%;
-  }
-  #connect::after{
-    width:700px;
-    height:420px;
-    right:-300px;
-    top:30%;
-  }
-  #connect .social-logo{
-    width:58px;
-    height:58px;
-    flex-basis:58px;
-    border-radius:14px;
-  }
-  #connect .social-content{gap:16px}
-}
-</style>
+    /* Header */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: var(--nav-h);
+      z-index: 50;
+      background: rgba(7, 7, 8, 0.72);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      transition: background-color 0.3s ease, border-color 0.3s ease;
+    }
+
+    .site-header.scrolled {
+      background: rgba(7, 7, 8, 0.92);
+      border-bottom-color: var(--line);
+    }
+
+    .nav-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 2px;
+      font-family: var(--font-serif);
+      font-size: 26px;
+      letter-spacing: -0.02em;
+      min-height: 44px;
+      line-height: 44px;
+      white-space: nowrap;
+    }
+
+    .brand-dot {
+      color: var(--accent);
+    }
+
+    .ist-clock {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      letter-spacing: 0.06em;
+      color: var(--subtle);
+      padding-left: 16px;
+      border-left: 1px solid var(--line);
+      white-space: nowrap;
+    }
+
+    .ist-clock strong {
+      color: var(--muted);
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .nav-links a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 40px;
+      padding: 0 14px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--muted);
+      border-radius: var(--radius-pill);
+      transition: color 0.2s ease, background-color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    /* Reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Sections */
+    section {
+      scroll-margin-top: calc(var(--nav-h) + 20px);
+      padding: 104px 0;
+    }
+
+    .section-divider {
+      border-top: 1px solid var(--line);
+    }
+
+    .kicker {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 14px;
+    }
+
+    h2 {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: clamp(2.35rem, 4.4vw, 3.6rem);
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+      margin: 0;
+      color: var(--text);
+    }
+
+    h2 em {
+      font-style: italic;
+      color: var(--muted);
+    }
+
+    /* Hero */
+    .hero {
+      padding-top: calc(var(--nav-h) + 52px);
+      padding-bottom: 84px;
+      min-height: calc(100svh - 20px);
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
+      gap: clamp(36px, 5vw, 76px);
+      align-items: center;
+    }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 22px;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: clamp(3.6rem, 7.6vw, 6.4rem);
+      line-height: 0.92;
+      letter-spacing: -0.03em;
+      margin: 0 0 26px;
+      color: var(--text);
+    }
+
+    h1 em {
+      font-style: italic;
+      color: #d6d6cf;
+    }
+
+    .hero-lead {
+      font-size: clamp(1.15rem, 1.9vw, 1.42rem);
+      font-weight: 500;
+      letter-spacing: -0.012em;
+      color: var(--text);
+      margin: 0 0 14px;
+    }
+
+    .hero-sub {
+      font-size: 15.5px;
+      line-height: 1.68;
+      color: var(--muted);
+      max-width: 46ch;
+      margin: 0 0 34px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 48px;
+      padding: 0 24px;
+      border-radius: var(--radius-pill);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.005em;
+      transition: transform 0.2s var(--ease-out), background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-light {
+      background: var(--text);
+      color: var(--accent-ink);
+    }
+    .btn-light:hover {
+      background: #ffffff;
+      transform: translateY(-2px);
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+    .btn-accent:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-ghost {
+      border: 1px solid var(--line-strong);
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.02);
+    }
+    .btn-ghost:hover {
+      border-color: var(--muted);
+      background: rgba(255, 255, 255, 0.06);
+      transform: translateY(-1px);
+    }
+
+    .hero-index {
+      margin-top: 44px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .hero-index-item {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .hero-index-num {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--subtle);
+      letter-spacing: 0.08em;
+    }
+
+    .hero-index-label {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .hero-visual {
+      margin: 0;
+      position: relative;
+    }
+
+    .portrait-frame {
+      position: relative;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      aspect-ratio: 3 / 4;
+      box-shadow: 0 36px 80px -34px rgba(0, 0, 0, 0.92);
+    }
+
+    .portrait-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.9s var(--ease-out);
+    }
+
+    .portrait-frame:hover img {
+      transform: scale(1.025);
+    }
+
+    .portrait-frame::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 58%, rgba(7, 7, 8, 0.65) 100%);
+      pointer-events: none;
+    }
+
+    .portrait-badge {
+      position: absolute;
+      left: 18px;
+      right: 18px;
+      bottom: 16px;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(244, 244, 239, 0.85);
+    }
+
+    /* Spotlight surface helper */
+    .spotlight-card {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .spotlight-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(
+        420px circle at var(--mx, 50%) var(--my, 50%),
+        rgba(255, 255, 255, 0.045),
+        transparent 55%
+      );
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      pointer-events: none;
+    }
+
+    .spotlight-card:hover::before {
+      opacity: 1;
+    }
+
+    /* About */
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: clamp(32px, 5vw, 72px);
+      align-items: start;
+    }
+
+    .about-copy {
+      margin: 0 0 34px;
+      font-size: 17px;
+      line-height: 1.72;
+      color: var(--muted);
+    }
+
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .fact-card {
+      padding: 22px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      transition: border-color 0.25s ease, transform 0.25s var(--ease-out);
+    }
+
+    .fact-card:hover {
+      border-color: var(--line-strong);
+      transform: translateY(-2px);
+    }
+
+    .fact-num {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--accent);
+      letter-spacing: 0.1em;
+      margin: 0 0 10px;
+    }
+
+    .fact-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 6px;
+    }
+
+    .fact-desc {
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    /* Focus */
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 42px;
+    }
+
+    .section-note {
+      font-size: 14px;
+      color: var(--subtle);
+      margin: 0;
+      max-width: 36ch;
+    }
+
+    .focus-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .focus-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: left;
+      width: 100%;
+      padding: 30px 28px;
+      min-height: 256px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      transition: transform 0.28s var(--ease-out), border-color 0.25s ease, background-color 0.25s ease;
+    }
+
+    .focus-card:hover {
+      transform: translateY(-4px);
+      background: var(--surface-hover);
+      border-color: var(--line-strong);
+    }
+
+    .card-num {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      color: var(--subtle);
+      margin: 0 0 24px;
+    }
+
+    .focus-card h3 {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      font-weight: 400;
+      letter-spacing: -0.015em;
+      margin: 0 0 10px;
+      color: var(--text);
+    }
+
+    .focus-card p {
+      font-size: 14.5px;
+      line-height: 1.62;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .focus-action {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .focus-action .arrow {
+      color: var(--accent);
+      font-size: 16px;
+      transition: transform 0.25s var(--ease-out);
+    }
+
+    .focus-card:hover .focus-action .arrow {
+      transform: translate(3px, -2px);
+    }
+
+    /* Notes & Featured Content */
+    .filter-bar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+      scrollbar-width: none;
+    }
+    .filter-bar::-webkit-scrollbar { display: none; }
+
+    .filter-btn {
+      min-height: 40px;
+      padding: 0 16px;
+      border-radius: var(--radius-pill);
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--muted);
+      border: 1px solid var(--line);
+      white-space: nowrap;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      color: var(--text);
+      border-color: var(--line-strong);
+    }
+
+    .filter-btn[aria-pressed="true"] {
+      background: var(--text);
+      color: var(--accent-ink);
+      border-color: var(--text);
+      font-weight: 600;
+    }
+
+    .notes-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .note-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: left;
+      padding: 26px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      transition: border-color 0.25s ease, background-color 0.25s ease, transform 0.25s var(--ease-out);
+    }
+
+    .note-card:hover {
+      border-color: var(--line-strong);
+      background: var(--surface-hover);
+      transform: translateY(-3px);
+    }
+
+    .note-card[hidden] {
+      display: none;
+    }
+
+    .note-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--subtle);
+      margin-bottom: 18px;
+    }
+
+    .note-tag {
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 500;
+    }
+
+    .note-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.52rem;
+      font-weight: 400;
+      line-height: 1.18;
+      letter-spacing: -0.01em;
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+
+    .note-card p {
+      font-size: 14px;
+      line-height: 1.62;
+      color: var(--muted);
+      margin: 0 0 22px;
+    }
+
+    .note-cta {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .note-cta span {
+      color: var(--accent);
+      transition: transform 0.2s ease;
+    }
+
+    .note-card:hover .note-cta span {
+      transform: translate(2px, -2px);
+    }
+
+    /* Connect */
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .social-card {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 22px 24px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      transition: border-color 0.25s ease, background-color 0.25s ease, transform 0.25s var(--ease-out);
+    }
+
+    .social-card:hover {
+      background: var(--surface-hover);
+      border-color: var(--line-strong);
+      transform: translateY(-3px);
+    }
+
+    .social-icon {
+      width: 48px;
+      height: 48px;
+      flex: 0 0 48px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: #1a1c22;
+      border: 1px solid var(--line);
+      color: var(--text);
+      transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .social-card:hover .social-icon {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+
+    .social-icon svg {
+      width: 22px;
+      height: 22px;
+      display: block;
+    }
+
+    .social-info {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .social-name {
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 2px;
+    }
+
+    .social-handle {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      color: var(--muted);
+      margin: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .social-arrow {
+      font-size: 17px;
+      color: var(--subtle);
+      transition: color 0.2s ease, transform 0.25s var(--ease-out);
+    }
+
+    .social-card:hover .social-arrow {
+      color: var(--accent);
+      transform: translate(3px, -2px);
+    }
+
+    /* Business Contact Strip */
+    .contact-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 22px;
+      padding: 30px 32px;
+      background: linear-gradient(135deg, rgba(22, 24, 29, 0.95), rgba(13, 14, 17, 0.98));
+      border: 1px solid var(--line);
+      border-radius: var(--radius-xl);
+    }
+
+    .contact-strip-copy {
+      max-width: 52ch;
+    }
+
+    .contact-label {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 8px;
+    }
+
+    .contact-heading {
+      font-family: var(--font-serif);
+      font-size: 1.75rem;
+      font-weight: 400;
+      line-height: 1.15;
+      margin: 0 0 6px;
+      color: var(--text);
+    }
+
+    .contact-sub {
+      font-size: 14px;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .contact-sub code {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--text);
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 52px 0 56px;
+      background: var(--bg);
+    }
+
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 28px;
+      padding-bottom: 28px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .footer-mark {
+      font-family: var(--font-serif);
+      font-size: 36px;
+      line-height: 1;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    .footer-mark span {
+      color: var(--accent);
+    }
+
+    .disclaimer {
+      font-size: 12.5px;
+      line-height: 1.65;
+      color: var(--subtle);
+      max-width: 72ch;
+      margin: 0;
+    }
+
+    .footer-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 24px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .footer-row a {
+      color: var(--muted);
+      min-height: 36px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: color 0.2s ease;
+    }
+    .footer-row a:hover {
+      color: var(--accent);
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(0, 0, 0, 0.78);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: grid;
+      place-items: center;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.22s ease, visibility 0.22s ease;
+    }
+
+    .modal-backdrop.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .modal-panel {
+      width: min(580px, 100%);
+      max-height: min(86vh, 720px);
+      overflow-y: auto;
+      background: #121317;
+      border: 1px solid var(--line-strong);
+      border-radius: 22px;
+      padding: 30px;
+      box-shadow: 0 36px 90px -24px rgba(0, 0, 0, 0.92);
+      transform: translateY(8px) scale(0.985);
+      transition: transform 0.25s var(--ease-out);
+    }
+
+    .modal-backdrop.open .modal-panel {
+      transform: translateY(0) scale(1);
+    }
+
+    .modal-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .modal-close {
+      width: 40px;
+      height: 40px;
+      flex: 0 0 40px;
+      border-radius: 50%;
+      border: 1px solid var(--line-strong);
+      display: grid;
+      place-items: center;
+      color: var(--text);
+      font-size: 18px;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .modal-close:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: var(--muted);
+    }
+
+    .modal-panel h3 {
+      font-family: var(--font-serif);
+      font-size: 1.95rem;
+      font-weight: 400;
+      line-height: 1.12;
+      margin: 6px 0 0;
+      color: var(--text);
+    }
+
+    .modal-body p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--muted);
+      margin: 0 0 14px;
+    }
+
+    .principle-list {
+      margin: 18px 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    .principle-list li {
+      padding: 16px 18px;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .principle-list strong {
+      display: block;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .form-grid {
+      display: grid;
+      gap: 14px;
+      margin-top: 12px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--line-strong);
+      background: var(--bg);
+      color: var(--text);
+      font: inherit;
+      font-size: 14px;
+    }
+
+    .field textarea {
+      min-height: 112px;
+      resize: vertical;
+    }
+
+    .form-status {
+      font-size: 13px;
+      color: var(--accent);
+      margin: 4px 0 0;
+      min-height: 20px;
+    }
+
+    /* Responsive */
+    @media (max-width: 920px) {
+      .hero {
+        min-height: auto;
+        padding-top: calc(var(--nav-h) + 32px);
+        padding-bottom: 64px;
+      }
+
+      .hero-grid,
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .portrait-frame {
+        aspect-ratio: 4 / 3;
+        max-width: 540px;
+      }
+
+      .focus-grid,
+      .notes-grid,
+      .social-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .focus-card {
+        min-height: auto;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .container {
+        width: calc(100% - 32px);
+      }
+
+      .ist-clock {
+        display: none;
+      }
+
+      .nav-links {
+        gap: 0;
+      }
+
+      .nav-links a {
+        padding: 0 9px;
+        font-size: 13px;
+      }
+
+      section {
+        padding: 68px 0;
+      }
+
+      .hero-index {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .facts-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cta-row .btn {
+        flex: 1 1 auto;
+      }
+
+      .contact-strip {
+        padding: 24px 20px;
+      }
+
+      .contact-actions {
+        width: 100%;
+      }
+
+      .contact-actions .btn {
+        flex: 1 1 auto;
+      }
+    }
+  </style>
 </head>
 <body>
-<nav><div class="wrap navin"><a class="logo" href="#">DY</a><div class="navlinks"><a href="#about">About</a><a href="#focus">Focus</a><a href="#connect">Connect</a></div></div></nav>
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<main>
-<section class="hero">
-  <div class="wrap grid">
-    <div>
-      <div class="eyebrow">Personal Portfolio / 2026</div>
-      <h1>Divyanshu<br>Yadav</h1>
-      <p class="lead">Trader. Investor. Content Creator.</p>
-      <p class="sub">A personal space for my work, ideas and journey across financial markets and digital content.</p>
-      <div class="actions">
-        <a class="btn primary" href="#about">Explore</a>
-        <a class="btn connect-btn" href="#connect" aria-label="Go to Connect section">
-          <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
-            <circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/>
-            <circle cx="17.4" cy="6.7" r="1.2" fill="currentColor"/>
-          </svg>
-          <span>Connect</span>
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <div class="brand-group">
+        <a href="#top" class="brand" aria-label="Divyanshu Yadav Home">
+          DY<span class="brand-dot" aria-hidden="true">.</span>
         </a>
+        <div class="ist-clock" aria-label="Current India Standard Time">
+          <span>IST</span>
+          <strong id="ist-time">--:--</strong>
+        </div>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#focus">Focus</a>
+        <a href="#notes">Notes</a>
+        <a href="#connect">Connect</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Personal Portfolio &middot; 2026</p>
+          <h1>Divyanshu<br /><em>Yadav</em></h1>
+          <p class="hero-lead">Trader. Investor. Content Creator.</p>
+          <p class="hero-sub">
+            A personal space for my work, ideas, and journey across financial markets and digital content.
+          </p>
+          <div class="cta-row">
+            <a href="#focus" class="btn btn-light" id="hero-explore-btn">
+              <span>Explore work</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="#connect" class="btn btn-accent" id="hero-connect-btn">
+              <span>Connect</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+
+          <div class="hero-index" aria-label="Core areas">
+            <div class="hero-index-item">
+              <span class="hero-index-num">01 / MARKETS</span>
+              <span class="hero-index-label">Risk-first execution</span>
+            </div>
+            <div class="hero-index-item">
+              <span class="hero-index-num">02 / CAPITAL</span>
+              <span class="hero-index-label">Long-term compounding</span>
+            </div>
+            <div class="hero-index-item">
+              <span class="hero-index-num">03 / MEDIA</span>
+              <span class="hero-index-label">YouTube, IG &amp; X</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-visual">
+          <div class="portrait-frame">
+            <img src="assets/hero-editorial.jpg" alt="Minimalist dark desk workspace with market chart notebook and pen" width="1200" height="1600" />
+            <div class="portrait-badge">
+              <span>Fig. 01 &mdash; Desk &amp; Process</span>
+              <span>India</span>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 01 About -->
+    <section id="about" class="section-divider">
+      <div class="container about-grid">
+        <div class="reveal">
+          <p class="kicker">01 &mdash; About</p>
+          <h2>Built around <em>discipline</em> &amp; learning.</h2>
+        </div>
+        <div class="reveal">
+          <p class="about-copy">
+            I approach financial markets with a process grounded in risk management, probability, and patience. Alongside active trading and long-term investing, I create content across social platforms to document lessons, observations, and clearer ways of thinking about money and decision-making.
+          </p>
+          <div class="facts-grid">
+            <div class="fact-card spotlight-card">
+              <p class="fact-num">01</p>
+              <p class="fact-title">Trading</p>
+              <p class="fact-desc">Market structure, probability, and disciplined risk limits.</p>
+            </div>
+            <div class="fact-card spotlight-card">
+              <p class="fact-num">02</p>
+              <p class="fact-title">Investing</p>
+              <p class="fact-desc">Long-term wealth creation and capital preservation.</p>
+            </div>
+            <div class="fact-card spotlight-card">
+              <p class="fact-num">03</p>
+              <p class="fact-title">Content</p>
+              <p class="fact-desc">Practical perspectives on YouTube, Instagram, and X.</p>
+            </div>
+            <div class="fact-card spotlight-card">
+              <p class="fact-num">04</p>
+              <p class="fact-title">Learning</p>
+              <p class="fact-desc">Ongoing research across markets, business, and behavior.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Focus -->
+    <section id="focus" class="section-divider">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker">02 &mdash; Focus</p>
+            <h2>What I <em>work</em> on.</h2>
+          </div>
+          <p class="section-note">Select any pillar below to inspect my operating principles or jump straight to related notes.</p>
+        </div>
+
+        <div class="focus-grid reveal">
+          <button type="button" class="focus-card spotlight-card" id="focus-markets-btn" data-open-modal="approach-modal">
+            <div>
+              <p class="card-num">01</p>
+              <h3>Markets</h3>
+              <p>Trading and investing with a process built around probability, risk control, and patience.</p>
+            </div>
+            <div class="focus-action">
+              <span>Read approach</span>
+              <span class="arrow" aria-hidden="true">&#8599;</span>
+            </div>
+          </button>
+
+          <a href="#notes" class="focus-card spotlight-card" id="focus-content-btn" data-filter-jump="creator">
+            <div>
+              <p class="card-num">02</p>
+              <h3>Content</h3>
+              <p>Breaking down ideas, observations, and useful perspectives across digital platforms.</p>
+            </div>
+            <div class="focus-action">
+              <span>Explore content</span>
+              <span class="arrow" aria-hidden="true">&rarr;</span>
+            </div>
+          </a>
+
+          <a href="#notes" class="focus-card spotlight-card" id="focus-ideas-btn" data-filter-jump="investing">
+            <div>
+              <p class="card-num">03</p>
+              <h3>Ideas</h3>
+              <p>Learning across markets, business, technology, and how better decisions compound.</p>
+            </div>
+            <div class="focus-action">
+              <span>Browse notes</span>
+              <span class="arrow" aria-hidden="true">&rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Notes & Featured Content -->
+    <section id="notes" class="section-divider">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker">03 &mdash; Notes &amp; Content</p>
+            <h2>Selected <em>perspectives.</em></h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter notes by category">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="markets" aria-pressed="false">Markets</button>
+            <button type="button" class="filter-btn" data-filter="investing" aria-pressed="false">Investing</button>
+            <button type="button" class="filter-btn" data-filter="creator" aria-pressed="false">Creator</button>
+          </div>
+        </div>
+
+        <div class="notes-grid reveal" id="notes-grid">
+          <button type="button" class="note-card spotlight-card" data-category="markets" data-note-id="risk">
+            <div>
+              <div class="note-meta">
+                <span class="note-tag">Markets</span>
+                <span>4 min read</span>
+              </div>
+              <h3>Why position sizing matters more than your entry</h3>
+              <p>A clean entry cannot rescue oversized risk. How fixed downside limits protect consistency across winning and losing streaks.</p>
+            </div>
+            <span class="note-cta">Read note <span aria-hidden="true">&#8599;</span></span>
+          </button>
+
+          <button type="button" class="note-card spotlight-card" data-category="investing" data-note-id="patience">
+            <div>
+              <div class="note-meta">
+                <span class="note-tag">Investing</span>
+                <span>5 min read</span>
+              </div>
+              <h3>Building patience through noisy market cycles</h3>
+              <p>Separating short-term headlines from long-term business fundamentals so conviction stays steady when volatility rises.</p>
+            </div>
+            <span class="note-cta">Read note <span aria-hidden="true">&#8599;</span></span>
+          </button>
+
+          <a class="note-card spotlight-card" data-category="creator" href="https://youtube.com/@divyanshu_yadav" target="_blank" rel="noopener noreferrer">
+            <div>
+              <div class="note-meta">
+                <span class="note-tag">YouTube</span>
+                <span>Channel</span>
+              </div>
+              <h3>Documenting decisions instead of chasing predictions</h3>
+              <p>Watch video breakdowns, lessons from the desk, and reflections on building a calm process in public.</p>
+            </div>
+            <span class="note-cta">Visit @Divyanshu_Yadav <span aria-hidden="true">&#8599;</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 Connect -->
+    <section id="connect" class="section-divider">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="kicker">04 &mdash; Connect</p>
+            <h2>Find me <em>online.</em></h2>
+          </div>
+          <p class="section-note">Follow across platforms or reach out directly for collaborations and media.</p>
+        </div>
+
+        <div class="social-grid reveal">
+          <a class="social-card spotlight-card" href="https://youtube.com/@divyanshu_yadav" target="_blank" rel="noopener noreferrer" aria-label="YouTube @Divyanshu_Yadav">
+            <div class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.51A3.02 3.02 0 0 0 .5 6.2C0 8.08 0 12 0 12s0 3.92.5 5.8a3.02 3.02 0 0 0 2.12 2.14c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14C24 15.92 24 12 24 12s0-3.92-.5-5.8ZM9.6 15.6V8.4L15.8 12l-6.2 3.6Z"/>
+              </svg>
+            </div>
+            <div class="social-info">
+              <p class="social-name">YouTube</p>
+              <p class="social-handle">@Divyanshu_Yadav</p>
+            </div>
+            <span class="social-arrow" aria-hidden="true">&#8599;</span>
+          </a>
+
+          <a class="social-card spotlight-card" href="https://instagram.com/divyanshupov" target="_blank" rel="noopener noreferrer" aria-label="Instagram @divyanshupov">
+            <div class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
+                <circle cx="12" cy="12" r="4.2" />
+                <circle cx="17.6" cy="6.4" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </div>
+            <div class="social-info">
+              <p class="social-name">Instagram</p>
+              <p class="social-handle">@divyanshupov</p>
+            </div>
+            <span class="social-arrow" aria-hidden="true">&#8599;</span>
+          </a>
+
+          <a class="social-card spotlight-card" href="https://x.com/divyanshupov" target="_blank" rel="noopener noreferrer" aria-label="X @divyanshupov">
+            <div class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117Z"/>
+              </svg>
+            </div>
+            <div class="social-info">
+              <p class="social-name">X</p>
+              <p class="social-handle">@divyanshupov</p>
+            </div>
+            <span class="social-arrow" aria-hidden="true">&#8599;</span>
+          </a>
+        </div>
+
+        <div class="contact-strip reveal">
+          <div class="contact-strip-copy">
+            <p class="contact-label">Collaborations &amp; Inquiries</p>
+            <p class="contact-heading">Work together or say hello.</p>
+            <p class="contact-sub">Direct email: <code id="contact-email">hello@divyanshuyadav.com</code></p>
+          </div>
+          <div class="contact-actions">
+            <button type="button" class="btn btn-ghost" id="copy-email-btn">Copy email</button>
+            <button type="button" class="btn btn-accent" id="open-inquiry-btn" data-open-modal="inquiry-modal">Send message</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-mark" aria-hidden="true">DY<span>.</span></div>
+        <p class="disclaimer">
+          <strong>Disclaimer:</strong> Content shared on this website and across linked social platforms is for educational and informational purposes only. It does not constitute SEBI-registered investment advice, trading tips, or a recommendation to buy or sell any security. Financial markets involve risk; please do your own research or consult a qualified advisor.
+        </p>
+      </div>
+      <div class="footer-row">
+        <span>&copy; 2026 Divyanshu Yadav</span>
+        <a href="#top">Back to top <span aria-hidden="true">&uarr;</span></a>
       </div>
     </div>
-    <div class="portrait"><img src="divyanshu-profile.jpg" alt="Divyanshu Yadav"></div>
-  </div>
-</section>
+  </footer>
 
-<section id="about">
-  <div class="wrap">
-    <div class="sectionhead"><div><div class="kicker">01 — About</div><h2 class="sectiontitle">Built around<br>discipline &amp; learning.</h2></div></div>
-    <div class="about">
-      <p>I am a profitable trader and investor with a focus on understanding markets, managing risk and continuously improving my decision-making. I also create content across social platforms to document ideas and perspectives.</p>
-      <div class="facts">
-        <div class="fact"><b>Trading</b><span>Market analysis &amp; risk management</span></div>
-        <div class="fact"><b>Investing</b><span>Long-term wealth creation</span></div>
-        <div class="fact"><b>Content</b><span>YouTube, Instagram &amp; X</span></div>
-        <div class="fact"><b>Learning</b><span>Continuous research &amp; development</span></div>
+  <!-- Trading Approach Modal -->
+  <div class="modal-backdrop" id="approach-modal" role="dialog" aria-modal="true" aria-labelledby="approach-title" aria-hidden="true">
+    <div class="modal-panel">
+      <div class="modal-top">
+        <div>
+          <p class="kicker" style="margin-bottom: 4px;">01 &mdash; Markets</p>
+          <h3 id="approach-title">Core operating principles</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p>Markets reward consistency and clear thinking over predictions. These three rules guide how I approach trading and long-term investing:</p>
+        <ul class="principle-list">
+          <li>
+            <strong>1. Protect downside first</strong>
+            Define risk before looking at potential reward. Preserving capital keeps you in the game long enough for edge to play out.
+          </li>
+          <li>
+            <strong>2. Think in probabilities</strong>
+            No single trade defines the process. Focus on repeatable execution, clean journaling, and honest post-trade review.
+          </li>
+          <li>
+            <strong>3. Stay patient &amp; selective</strong>
+            Doing nothing is an active position. Wait for clarity instead of forcing trades out of boredom or noise.
+          </li>
+        </ul>
       </div>
     </div>
   </div>
-</section>
 
-<section id="focus">
-  <div class="wrap">
-    <div class="sectionhead"><div><div class="kicker">02 — Focus</div><h2 class="sectiontitle">What I work on.</h2></div></div>
-    <div class="cards">
-      <article class="card"><div><div class="cardnum">01</div><h3>Markets</h3><p>Trading and investing with a process built around probability, risk and patience.</p></div><div class="arrow">↗</div></article>
-      <article class="card"><div><div class="cardnum">02</div><h3>Content</h3><p>Sharing ideas, observations and useful perspectives through digital platforms.</p></div><div class="arrow">↗</div></article>
-      <article class="card"><div><div class="cardnum">03</div><h3>Ideas</h3><p>Learning across markets, business, technology and the world around us.</p></div><div class="arrow">↗</div></article>
+  <!-- Note Reader Modal -->
+  <div class="modal-backdrop" id="note-modal" role="dialog" aria-modal="true" aria-labelledby="note-modal-title" aria-hidden="true">
+    <div class="modal-panel">
+      <div class="modal-top">
+        <div>
+          <p class="kicker" id="note-modal-tag" style="margin-bottom: 4px;">Note</p>
+          <h3 id="note-modal-title">Title</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body" id="note-modal-body"></div>
     </div>
   </div>
-</section>
 
-<section id="connect">
-  <div class="wrap">
-    <div class="sectionhead"><div><div class="kicker">03 — Connect</div><h2 class="sectiontitle">Find me online.</h2></div></div>
-    <div class="socials">
-      <a class="social" href="https://youtube.com/@divyanshu_yadav" target="_blank" rel="noopener">
-        <span class="social-content">
-          <span class="social-logo">
-            <span class="scratch"></span>
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <rect x="2" y="5" width="20" height="14" rx="4" fill="#fff"/>
-              <path d="M10 8.5 17 12l-7 3.5z" fill="#111214"/>
-            </svg>
-          </span>
-          <span><b>YouTube</b><small>@Divyanshu_Yadav</small></span>
-        </span>
-        <span class="social-arrow">↗</span>
-      </a>
-
-      <a class="social" href="https://instagram.com/divyanshupov" target="_blank" rel="noopener">
-        <span class="social-content">
-          <span class="social-logo">
-            <span class="scratch"></span>
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="#fff" stroke-width="1.9"/>
-              <circle cx="12" cy="12" r="4" fill="none" stroke="#fff" stroke-width="1.9"/>
-              <circle cx="17.2" cy="6.8" r="1.2" fill="#fff"/>
-            </svg>
-          </span>
-          <span><b>Instagram</b><small>@divyanshupov</small></span>
-        </span>
-        <span class="social-arrow">↗</span>
-      </a>
-
-      <a class="social" href="https://x.com/divyanshupov" target="_blank" rel="noopener">
-        <span class="social-content">
-          <span class="social-logo">
-            <span class="scratch"></span>
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M5 4.5 11.2 12 5.3 19.5h2.8l4.4-5.6 4.6 5.6H19l-6.4-7.8L18.1 4.5h-2.8l-4.2 5.1-4.1-5.1z" fill="#fff"/>
-            </svg>
-          </span>
-          <span><b>X / Twitter</b><small>@divyanshupov</small></span>
-        </span>
-        <span class="social-arrow">↗</span>
-      </a>
+  <!-- Inquiry Modal -->
+  <div class="modal-backdrop" id="inquiry-modal" role="dialog" aria-modal="true" aria-labelledby="inquiry-title" aria-hidden="true">
+    <div class="modal-panel">
+      <div class="modal-top">
+        <div>
+          <p class="kicker" style="margin-bottom: 4px;">Contact</p>
+          <h3 id="inquiry-title">Send a message</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+      </div>
+      <form id="inquiry-form" class="form-grid" novalidate>
+        <div class="field">
+          <label for="inq-name">Your name</label>
+          <input id="inq-name" name="name" type="text" placeholder="e.g. Rohan Sharma" required />
+        </div>
+        <div class="field">
+          <label for="inq-email">Email address</label>
+          <input id="inq-email" name="email" type="email" placeholder="you@example.com" required />
+        </div>
+        <div class="field">
+          <label for="inq-topic">Topic</label>
+          <select id="inq-topic" name="topic">
+            <option value="Collaboration">Brand collaboration</option>
+            <option value="Media / Podcast">Media or podcast invite</option>
+            <option value="General">General message</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="inq-message">Message</label>
+          <textarea id="inq-message" name="message" placeholder="Share a brief overview of your inquiry..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-accent" style="width: 100%;">Compose email</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
     </div>
   </div>
-</section>
-</main>
 
-<footer><div class="wrap footer"><span>© 2026 Divyanshu Yadav</span><span>Personal website</span></div></footer>
+  <script>
+    (function () {
+      const header = document.getElementById("site-header");
+      const progressBar = document.getElementById("scroll-progress");
+
+      const updateScroll = () => {
+        const y = window.scrollY;
+        header.classList.toggle("scrolled", y > 12);
+        const docH = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docH > 0 ? Math.min(100, Math.max(0, (y / docH) * 100)) : 0;
+        progressBar.style.width = pct.toFixed(2) + "%";
+      };
+
+      window.addEventListener("scroll", updateScroll, { passive: true });
+      updateScroll();
+
+      // Live IST clock
+      const istTimeEl = document.getElementById("ist-time");
+      function updateIST() {
+        try {
+          const now = new Date();
+          istTimeEl.textContent = new Intl.DateTimeFormat("en-IN", {
+            timeZone: "Asia/Kolkata",
+            hour: "2-digit",
+            minute: "2-digit",
+            hour12: false
+          }).format(now);
+        } catch {
+          istTimeEl.textContent = "IST";
+        }
+      }
+      updateIST();
+      setInterval(updateIST, 30000);
+
+      // Scroll reveal observer
+      const reveals = document.querySelectorAll(".reveal");
+      if ("IntersectionObserver" in window) {
+        const obs = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        reveals.forEach((el) => obs.observe(el));
+      } else {
+        reveals.forEach((el) => el.classList.add("visible"));
+      }
+
+      // Subtle pointer spotlight on cards (desktop)
+      document.querySelectorAll(".spotlight-card").forEach((card) => {
+        card.addEventListener("pointermove", (e) => {
+          if (e.pointerType !== "mouse") return;
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty("--mx", (e.clientX - rect.left) + "px");
+          card.style.setProperty("--my", (e.clientY - rect.top) + "px");
+        });
+      });
+
+      // Notes filter logic
+      const filterBtns = Array.from(document.querySelectorAll(".filter-btn"));
+      const noteCards = Array.from(document.querySelectorAll("#notes-grid .note-card"));
+
+      function applyFilter(category) {
+        filterBtns.forEach((btn) => {
+          btn.setAttribute("aria-pressed", String(btn.dataset.filter === category));
+        });
+        noteCards.forEach((card) => {
+          const match = category === "all" || card.dataset.category === category;
+          card.hidden = !match;
+        });
+      }
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => applyFilter(btn.dataset.filter));
+      });
+
+      document.querySelectorAll("[data-filter-jump]").forEach((link) => {
+        link.addEventListener("click", () => applyFilter(link.dataset.filterJump));
+      });
+
+      // Note content
+      const notesData = {
+        risk: {
+          tag: "Markets · 4 min read",
+          title: "Why position sizing matters more than your entry",
+          paragraphs: [
+            "Most participants spend nearly all their energy searching for the perfect indicator or entry trigger. Experienced traders spend far more time asking: how much do I lose if I am wrong?",
+            "When downside per idea is capped consistently, a normal string of losing trades stays manageable—both financially and emotionally. You stop trying to win back losses with oversized bets.",
+            "Process over prediction: protect capital first, let asymmetric setups pay for the noise."
+          ]
+        },
+        patience: {
+          tag: "Investing · 5 min read",
+          title: "Building patience through noisy market cycles",
+          paragraphs: [
+            "Daily market commentary creates constant urgency. Long-term compounding asks for almost the opposite: clear criteria, calm temperament, and the willingness to ignore short-term chatter.",
+            "Writing down why you own a business—and what facts would actually change your thesis—makes it far easier to stay objective during drawdowns.",
+            "Good decisions compound quietly when you give time and discipline room to work."
+          ]
+        }
+      };
+
+      // Accessible modals
+      let lastTrigger = null;
+      const backdrops = Array.from(document.querySelectorAll(".modal-backdrop"));
+
+      function openModal(id, triggerEl) {
+        const el = document.getElementById(id);
+        if (!el) return;
+        lastTrigger = triggerEl || document.activeElement;
+        el.classList.add("open");
+        el.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+        const closeBtn = el.querySelector("[data-close-modal]");
+        if (closeBtn) closeBtn.focus();
+      }
+
+      function closeAllModals() {
+        backdrops.forEach((b) => {
+          b.classList.remove("open");
+          b.setAttribute("aria-hidden", "true");
+        });
+        document.body.style.overflow = "";
+        if (lastTrigger && typeof lastTrigger.focus === "function") {
+          lastTrigger.focus();
+        }
+      }
+
+      document.querySelectorAll("[data-open-modal]").forEach((btn) => {
+        btn.addEventListener("click", () => openModal(btn.dataset.openModal, btn));
+      });
+
+      document.querySelectorAll("[data-note-id]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const item = notesData[btn.dataset.noteId];
+          if (!item) return;
+          document.getElementById("note-modal-tag").textContent = item.tag;
+          document.getElementById("note-modal-title").textContent = item.title;
+          const body = document.getElementById("note-modal-body");
+          body.innerHTML = item.paragraphs.map((p) => `<p>${p}</p>`).join("");
+          openModal("note-modal", btn);
+        });
+      });
+
+      backdrops.forEach((b) => {
+        b.addEventListener("click", (e) => {
+          if (e.target === b) closeAllModals();
+        });
+        b.querySelectorAll("[data-close-modal]").forEach((btn) => {
+          btn.addEventListener("click", closeAllModals);
+        });
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeAllModals();
+      });
+
+      // Copy email
+      const copyBtn = document.getElementById("copy-email-btn");
+      const emailText = document.getElementById("contact-email").textContent.trim();
+      copyBtn.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(emailText);
+        } catch {
+          const tmp = document.createElement("textarea");
+          tmp.value = emailText;
+          document.body.appendChild(tmp);
+          tmp.select();
+          document.execCommand("copy");
+          tmp.remove();
+        }
+        const orig = copyBtn.textContent;
+        copyBtn.textContent = "Copied \u2713";
+        setTimeout(() => { copyBtn.textContent = orig; }, 1800);
+      });
+
+      // Inquiry form -> mailto compose
+      const form = document.getElementById("inquiry-form");
+      const status = document.getElementById("form-status");
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        if (!form.checkValidity()) {
+          status.textContent = "Please enter your name, a valid email, and a brief message.";
+          return;
+        }
+        const name = document.getElementById("inq-name").value.trim();
+        const email = document.getElementById("inq-email").value.trim();
+        const topic = document.getElementById("inq-topic").value;
+        const msg = document.getElementById("inq-message").value.trim();
+        const subject = encodeURIComponent(`[divyanshuyadav.com] ${topic} — ${name}`);
+        const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nTopic: ${topic}\n\n${msg}`);
+        window.location.href = `mailto:${emailText}?subject=${subject}&body=${body}`;
+        status.textContent = "Opening your email app with this message ready.";
+      });
+    })();
+  </script>
 </body>
-</html> 
+</html>
